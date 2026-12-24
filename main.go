@@ -177,9 +177,9 @@ func (g *game) draw() {
 	}
 
 	if g.over {
-		msg := fmt.Sprintf(" game over — final score %d — press r to restart, q to quit ", g.score)
+		msg := fmt.Sprintf(" game over: final score %d, press r to restart, q to quit ", g.score)
 		if g.score > 0 && g.score == g.highScore {
-			msg = fmt.Sprintf(" new high score: %d! — press r to restart, q to quit ", g.score)
+			msg = fmt.Sprintf(" new high score: %d! press r to restart, q to quit ", g.score)
 		}
 		for i, r := range msg {
 			termbox.SetCell(i, boardH+3, r, termbox.ColorRed, termbox.ColorDefault)
@@ -193,7 +193,7 @@ func (g *game) draw() {
 		if g.obstaclesOn {
 			obstaclesState = "on"
 		}
-		hint := fmt.Sprintf(" wasd / arrows to move — m: wrap (%s) — o: obstacles (%s) — q to quit ", wrapState, obstaclesState)
+		hint := fmt.Sprintf(" wasd / arrows to move | m: wrap (%s) | o: obstacles (%s) | q to quit ", wrapState, obstaclesState)
 		for i, r := range hint {
 			termbox.SetCell(i, boardH+3, r, termbox.ColorDarkGray, termbox.ColorDefault)
 		}
