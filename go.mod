@@ -1,4 +1,4 @@
-module github.com/zeldxh/snakr
+module github.com/zelkru/snek
 
 go 1.27.0
 

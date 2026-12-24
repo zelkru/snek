@@ -1,4 +1,4 @@
-# snakr
+# snek
 
 Terminal snake game in Go, built with [termbox-go](https://github.com/nsf/termbox-go).
 
